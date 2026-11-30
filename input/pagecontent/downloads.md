@@ -2,7 +2,7 @@
 
 A downloadable version of the entire implementation guide is available so it can be hosted locally:
 
-- [Downloadable Copy](full-ig.zip)
+- [Downloadable Copy](../full-ig.zip)
 
 ### Package file
 
